@@ -117,7 +117,3 @@ openssl s_client -connect 192.168.100.31:9443 -servername www.microsoft.com </de
 | `gen-keys.sh` で鍵抽出に失敗 | `docker run --rm ghcr.io/xtls/xray-core x25519` の出力形式を確認 |
 | ログを見たい | `docker compose logs -f xray` |
 | 設定変更を反映 | `config/config.json` 変更後に `docker compose restart xray` |
-
-## セキュリティ注意
-
-`.env` / `.secrets.env` / `config/config.json` / `client/` には鍵や UUID が含まれます。これらは `.gitignore` 済みで、リポジトリにコミットしないでください。
