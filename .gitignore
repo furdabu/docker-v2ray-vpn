@@ -1,0 +1,6 @@
+# 秘匿情報・生成物(コミット禁止)
+.env
+.secrets.env
+config/config.json
+client/*.txt
+client/*.png
